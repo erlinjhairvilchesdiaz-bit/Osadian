@@ -1,0 +1,10 @@
+Coloca aquí tu logo con el nombre exacto:
+
+    logo.png
+
+Tamaño recomendado: 160x50 px (horizontal) o 80x80 px (cuadrado)
+Formatos aceptados: .png, .jpg, .svg
+
+Una vez colocado, el logo aparecerá automáticamente en el sidebar de la aplicación.
+
+
